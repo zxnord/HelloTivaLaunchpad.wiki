@@ -1,4 +1,4 @@
-Welcome to the HelloTivaLaunchpad wiki!
+# Introduction
 
 This page helps users of this embedded MCU to set a working environment of it in linux.
 
